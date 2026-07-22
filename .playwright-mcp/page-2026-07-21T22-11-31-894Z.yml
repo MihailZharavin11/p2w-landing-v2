@@ -1,0 +1,333 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f1e3]:
+    - generic [ref=f1e5]:
+      - link "PLUG2WIN home" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - generic "PLUG2WIN" [ref=f1e7]:
+          - text: PLUG
+          - img [ref=f1e8]:
+            - generic [ref=f1e10]: "2"
+          - text: WIN
+      - navigation "Modules" [ref=f1e11]:
+        - link "Gamification" [ref=f1e12] [cursor=pointer]:
+          - /url: /gamification
+        - link "Smart Offers" [ref=f1e13] [cursor=pointer]:
+          - /url: /smart-offers
+        - link "Tournaments" [ref=f1e14] [cursor=pointer]:
+          - /url: /tournaments
+        - link "Sport" [ref=f1e15] [cursor=pointer]:
+          - /url: /sport
+        - link "Analytics" [ref=f1e16] [cursor=pointer]:
+          - /url: /analytics
+      - link "Book a demo" [ref=f1e18] [cursor=pointer]:
+        - /url: https://calendly.com/plug-2-win/demo
+  - main [ref=f1e19]:
+    - region [ref=f1e20]:
+      - generic [ref=f1e21]:
+        - generic [ref=f1e22]:
+          - paragraph [ref=f1e23]: Managed engagement platform
+          - heading "We run retention for iGaming operators." [level=1] [ref=f1e25]
+          - paragraph [ref=f1e26]: Gamification, smart offers, tournaments, sport and analytics — one engine on top of your casino or sportsbook, operated by our team. Turn every player visit into revenue.
+          - generic [ref=f1e27]:
+            - link "Book a demo" [ref=f1e28] [cursor=pointer]:
+              - /url: https://calendly.com/plug-2-win/demo
+            - link "Explore the five engines" [ref=f1e29] [cursor=pointer]:
+              - /url: "#engines"
+          - generic [ref=f1e30]:
+            - generic [ref=f1e31]:
+              - term [ref=f1e32]: ARPPU in live A/B
+              - definition [ref=f1e33]: +15–66%
+            - generic [ref=f1e34]:
+              - term [ref=f1e35]: Go-live
+              - definition [ref=f1e36]: ≤ 2 weeks
+            - generic [ref=f1e37]:
+              - term [ref=f1e38]: Player data we take
+              - definition [ref=f1e39]: Zero PII
+        - generic [ref=f1e40]:
+          - generic [ref=f1e42]:
+            - generic [ref=f1e43]: "Smart offer · for player #208102"
+            - generic [ref=f1e44]:
+              - text: 100 FS
+              - emphasis [ref=f1e45]: + 100 coins
+          - generic [ref=f1e48]:
+            - text: Deposit frequency
+            - generic [ref=f1e49]: +22%
+          - generic [ref=f1e50]:
+            - generic [ref=f1e51]: "#3"
+            - generic [ref=f1e52]:
+              - text: in prize zone
+              - emphasis [ref=f1e53]: tournament live · 5d:22h
+    - region [ref=f1e54]:
+      - generic [ref=f1e55]:
+        - generic [ref=f1e56]:
+          - paragraph [ref=f1e57]:
+            - strong [ref=f1e58]: 70% of players leave after the first deposit.
+            - text: Acquisition keeps getting more expensive — retention is where the money is.
+          - heading "A plug-in engine that changes how players behave." [level=2] [ref=f1e59]
+        - list [ref=f1e60]:
+          - listitem [ref=f1e61]:
+            - generic [ref=f1e62]: Players visit, bet, leave
+            - generic [ref=f1e66]: Players play missions, earn rewards, deposit again
+          - listitem [ref=f1e67]:
+            - generic [ref=f1e68]: Bonuses feel like transactions
+            - generic [ref=f1e72]: Bonuses feel like achievements
+          - listitem [ref=f1e73]:
+            - generic [ref=f1e74]: You react after players churn
+            - generic [ref=f1e78]: You react before they leave
+          - listitem [ref=f1e79]:
+            - generic [ref=f1e80]: One campaign for everyone
+            - generic [ref=f1e84]: A personal offer per player
+          - listitem [ref=f1e85]:
+            - generic [ref=f1e86]: Manual, slow campaign launches
+            - generic [ref=f1e90]: Automated, instant triggers
+    - region [ref=f1e91]:
+      - generic [ref=f1e92]:
+        - generic [ref=f1e93]:
+          - heading "Plugs on top. Players never leave your UI." [level=2] [ref=f1e94]
+          - paragraph [ref=f1e95]: Your platform streams basic events. Our engine decides. Rewards land through your own bonus API — players only ever see your brand.
+        - 'img "How PLUG2WIN works: your platform sends deposit, bet and session events to the PLUG2WIN engine; the engine runs missions, offers, tournaments, sport and analytics; rewards flow back to your player through your bonus API, and the loop repeats." [ref=f1e97]':
+          - generic [ref=f1e98]:
+            - generic [ref=f1e99]: Your platform
+            - generic [ref=f1e100]: deposits · bets · sessions
+            - generic [ref=f1e101]: tokenized IDs — zero PII
+          - generic [ref=f1e102]: events
+          - generic [ref=f1e107]:
+            - generic [ref=f1e108]: PLUG2WIN engine
+            - generic [ref=f1e109]:
+              - generic [ref=f1e110]: Missions
+              - generic [ref=f1e111]: Offers
+              - generic [ref=f1e112]: Tournaments
+              - generic [ref=f1e113]: Sport
+              - generic [ref=f1e114]: Analytics
+            - generic [ref=f1e115]: segments · churn & LTV · retention loop
+          - generic [ref=f1e116]: rewards
+          - generic [ref=f1e121]:
+            - generic [ref=f1e122]: Your player
+            - generic [ref=f1e123]: widget in your UI, your brand only
+            - generic [ref=f1e124]: free spins · bonus cash · deposit bonus
+          - generic [ref=f1e125]: the player comes back — the loop repeats
+        - generic [ref=f1e130]:
+          - generic [ref=f1e131]: Up to 2 weeks to go live
+          - generic [ref=f1e132]: ·
+          - generic [ref=f1e133]: API only
+          - generic [ref=f1e134]: ·
+          - generic [ref=f1e135]: No platform changes
+    - region [ref=f1e136]:
+      - generic [ref=f1e137]:
+        - generic [ref=f1e138]:
+          - heading "One platform. Five engines." [level=2] [ref=f1e139]
+          - paragraph [ref=f1e140]: Each one works standalone. Together they share a single coin economy — and every screen of it wears your brand, not ours.
+        - generic [ref=f1e141]:
+          - link [ref=f1e143] [cursor=pointer]:
+            - /url: /gamification
+            - generic [ref=f1e144]:
+              - heading "Casino Gamification" [level=3] [ref=f1e145]
+              - paragraph [ref=f1e146]: "An always-on meta-game: missions, piggy bank, scratch cards, wheel, store, lootboxes. A reason to return every day."
+              - generic [ref=f1e147]: Explore the module
+            - img "Missions screen of the gamification widget, branded for a casino" [ref=f1e151]
+          - link [ref=f1e153] [cursor=pointer]:
+            - /url: /smart-offers
+            - generic [ref=f1e154]:
+              - heading "Smart Offers" [level=3] [ref=f1e155]
+              - paragraph [ref=f1e156]: The engine reads each player and builds their offer on the fly — type, amount, goal and wording. No manager required.
+              - generic [ref=f1e157]: Explore the module
+            - generic [ref=f1e160]:
+              - generic [ref=f1e161]: losing streak → cashback
+              - generic [ref=f1e162]: gone quiet → comeback boost
+              - generic [ref=f1e163]: abandoned deposit → sweetener
+          - link [ref=f1e165] [cursor=pointer]:
+            - /url: /tournaments
+            - generic [ref=f1e166]:
+              - heading "Tournaments" [level=3] [ref=f1e167]
+              - paragraph [ref=f1e168]: Live races on the game screen. 12 ways to score, leaderboard under 2 seconds.
+              - generic [ref=f1e169]: Explore the module
+            - img "Live tournament card with prize pool and player position" [ref=f1e173]
+          - link [ref=f1e175] [cursor=pointer]:
+            - /url: /sport
+            - generic [ref=f1e176]:
+              - heading "Sport" [level=3] [ref=f1e177]
+              - paragraph [ref=f1e178]: Bet missions, scratch and store for the sportsbook — one coin balance with casino, margin-safe rules.
+              - generic [ref=f1e179]: Explore the module
+          - link [ref=f1e183] [cursor=pointer]:
+            - /url: /analytics
+            - generic [ref=f1e184]:
+              - heading "Analytics" [level=3] [ref=f1e185]
+              - paragraph [ref=f1e186]: Churn risk, LTV forecast and 8-dimension segmentation on every player — refreshed daily in your admin.
+              - generic [ref=f1e187]: Explore the module
+            - img "Analytics overview dashboard with player KPIs and churn trends" [ref=f1e191]
+    - region [ref=f1e192]:
+      - generic [ref=f1e193]:
+        - generic [ref=f1e194]:
+          - heading "We don't hand over tools and leave." [level=2] [ref=f1e195]
+          - paragraph [ref=f1e196]: "Cheap platforms ship you a flat-pack kit: hire the people, learn the admin, watch the bonus cost yourself. PLUG2WIN is the master who does the whole job — you point, we build, then we keep operating it with you."
+        - generic [ref=f1e197]:
+          - generic [ref=f1e198]:
+            - generic [ref=f1e199]: The usual way
+            - paragraph [ref=f1e200]: “Here's your admin. Good luck.”
+            - paragraph [ref=f1e201]: Toolkit handed over — hiring, learning and running it is on you. Who watches the bonus cost? Who knows which mechanic fixes which metric?
+          - generic [ref=f1e202]:
+            - generic [ref=f1e203]: PLUG2WIN · fully managed
+            - paragraph [ref=f1e204]: Full cycle, run with your team.
+            - list [ref=f1e205]:
+              - listitem [ref=f1e206]: Setup
+              - listitem [ref=f1e207]: Campaigns
+              - listitem [ref=f1e208]: QA
+              - listitem [ref=f1e209]: Analytics
+              - listitem [ref=f1e210]: Recommendations
+            - paragraph [ref=f1e211]: Our success team knows which mechanic moves which metric — and runs the economy watch daily, so bonus cost never surprises you.
+        - paragraph [ref=f1e213]: Prefer self-service? The admin panel, docs and support are included too.
+    - region [ref=f1e214]:
+      - generic [ref=f1e215]:
+        - generic [ref=f1e216]:
+          - 'heading "Tested the hard way: live A/B splits." [level=2] [ref=f1e217]'
+          - paragraph [ref=f1e218]: "28,500+ players · control vs test · same games, same bonuses — the only difference is PLUG2WIN. Every single brand: players deposit more and stay longer."
+        - generic [ref=f1e220]:
+          - generic [ref=f1e221]:
+            - definition [ref=f1e222]: +15–66%
+            - term [ref=f1e223]: ARPPU
+          - generic [ref=f1e224]:
+            - definition [ref=f1e225]: +13–66%
+            - term [ref=f1e226]: Deposits per user
+          - generic [ref=f1e227]:
+            - definition [ref=f1e228]: +6–46%
+            - term [ref=f1e229]: Avg deposit
+        - generic [ref=f1e230]:
+          - generic [ref=f1e231]:
+            - generic [ref=f1e232]:
+              - heading "Brand A" [level=3] [ref=f1e233]
+              - generic [ref=f1e234]: 13,600+ players in the split
+            - generic [ref=f1e235]:
+              - generic [ref=f1e236]:
+                - term [ref=f1e237]: Turnover per user
+                - definition [ref=f1e238]: +20%
+              - generic [ref=f1e239]:
+                - term [ref=f1e240]: ARPPU
+                - definition [ref=f1e241]: +18%
+              - generic [ref=f1e242]:
+                - term [ref=f1e243]: Retained players at D30
+                - definition [ref=f1e244]: +32%
+          - generic [ref=f1e245]:
+            - generic [ref=f1e246]:
+              - heading "Brand B" [level=3] [ref=f1e247]
+              - generic [ref=f1e248]: 12,200+ players in the split
+            - generic [ref=f1e249]:
+              - generic [ref=f1e250]:
+                - term [ref=f1e251]: Deposits-in per user
+                - definition [ref=f1e252]: +66%
+              - generic [ref=f1e253]:
+                - term [ref=f1e254]: Avg deposit
+                - definition [ref=f1e255]: +46%
+              - generic [ref=f1e256]:
+                - term [ref=f1e257]: ARPPU
+                - definition [ref=f1e258]: +66%
+          - generic [ref=f1e259]:
+            - generic [ref=f1e260]:
+              - heading "Brand C" [level=3] [ref=f1e261]
+              - generic [ref=f1e262]: 2,600+ players · newest launch
+            - generic [ref=f1e263]:
+              - generic [ref=f1e264]:
+                - term [ref=f1e265]: Active users
+                - definition [ref=f1e266]: +34%
+              - generic [ref=f1e267]:
+                - term [ref=f1e268]: Retained players at D30
+                - definition [ref=f1e269]: +50%
+              - generic [ref=f1e270]:
+                - term [ref=f1e271]: ARPPU
+                - definition [ref=f1e272]: +15%
+        - paragraph [ref=f1e274]: "Brand names under NDA — full A/B tables, including D30 retention, are shared in the demo. The same LiveOps engine on casino: +30% Reg→FTD, −13% one-time depositors, +22% deposit frequency, −30% bonus cost in a quarter."
+    - region [ref=f1e275]:
+      - generic [ref=f1e276]:
+        - generic [ref=f1e278]:
+          - heading "Zero PII. Your data stays yours." [level=2] [ref=f1e279]
+          - list [ref=f1e280]:
+            - listitem [ref=f1e281]:
+              - strong [ref=f1e282]: No sensitive data.
+              - text: We never receive names, emails, phones or payment details.
+            - listitem [ref=f1e283]:
+              - strong [ref=f1e284]: Tokenized events only.
+              - text: Anonymized player IDs and behavioral events.
+            - listitem [ref=f1e285]:
+              - strong [ref=f1e286]: Nothing to breach.
+              - text: No sensitive data on our side = no breach risk.
+            - listitem [ref=f1e287]:
+              - strong [ref=f1e288]: Built for regulated markets.
+              - text: MGA / UKGC-grade data protection standards.
+        - generic [ref=f1e290]:
+          - heading "Will it run on your stack?" [level=3] [ref=f1e291]
+          - generic [ref=f1e292]:
+            - generic [ref=f1e293]: Native integrations
+            - generic [ref=f1e294]: SoftSwiss · TrueLabel
+            - generic [ref=f1e295]: Already integrated — live in up to 2 weeks, API only.
+          - generic [ref=f1e296]:
+            - generic [ref=f1e297]: Any other platform — check two things
+            - generic [ref=f1e298]:
+              - generic [ref=f1e299]: "1"
+              - paragraph [ref=f1e300]:
+                - strong [ref=f1e301]: Bonus API.
+                - text: You can grant free spins, bonus cash or deposit bonuses programmatically.
+            - generic [ref=f1e302]:
+              - generic [ref=f1e303]: "2"
+              - paragraph [ref=f1e304]:
+                - strong [ref=f1e305]: Event streaming.
+                - text: "Real-time player events: deposits, bets, sessions (e.g. Kafka or RabbitMQ)."
+          - paragraph [ref=f1e306]: Both boxes ticked? We can go live in weeks.
+    - region [ref=f1e307]:
+      - generic [ref=f1e308]:
+        - heading "Four steps from here to going live." [level=2] [ref=f1e310]
+        - list [ref=f1e311]:
+          - listitem [ref=f1e312]:
+            - generic [ref=f1e313]: "01"
+            - generic [ref=f1e314]: Discovery call
+            - generic [ref=f1e315]: Your goals, players, challenges
+          - listitem [ref=f1e316]:
+            - generic [ref=f1e317]: "02"
+            - generic [ref=f1e318]: Team demo
+            - generic [ref=f1e319]: PLUG2WIN configured for your brand
+          - listitem [ref=f1e320]:
+            - generic [ref=f1e321]: "03"
+            - generic [ref=f1e322]: Contract
+            - generic [ref=f1e323]: Terms, data scope, NDA
+          - listitem [ref=f1e324]:
+            - generic [ref=f1e325]: "04"
+            - generic [ref=f1e326]: Setup & integration
+            - generic [ref=f1e327]: API only — live in up to 2 weeks
+        - generic [ref=f1e329]:
+          - link "Book a demo" [ref=f1e330] [cursor=pointer]:
+            - /url: https://calendly.com/plug-2-win/demo
+          - generic [ref=f1e333]: 30 minutes, on your numbers — calendly.com/plug-2-win/demo
+  - contentinfo [ref=f1e334]:
+    - generic [ref=f1e335]:
+      - generic [ref=f1e336]:
+        - link "PLUG2WIN home" [ref=f1e337] [cursor=pointer]:
+          - /url: /
+          - generic "PLUG2WIN" [ref=f1e338]:
+            - text: PLUG
+            - img [ref=f1e339]:
+              - generic [ref=f1e341]: "2"
+            - text: WIN
+        - paragraph [ref=f1e342]: Managed engagement platform for iGaming operators. Five engines, one coin economy — run by the team that built them.
+        - link "Book a demo" [ref=f1e343] [cursor=pointer]:
+          - /url: https://calendly.com/plug-2-win/demo
+      - navigation "Modules (footer)" [ref=f1e344]:
+        - generic [ref=f1e345]: Platform
+        - link "Casino Gamification" [ref=f1e346] [cursor=pointer]:
+          - /url: /gamification
+        - link "Smart Offers" [ref=f1e347] [cursor=pointer]:
+          - /url: /smart-offers
+        - link "Tournaments" [ref=f1e348] [cursor=pointer]:
+          - /url: /tournaments
+        - link "Sport Module" [ref=f1e349] [cursor=pointer]:
+          - /url: /sport
+        - link "Analytics" [ref=f1e350] [cursor=pointer]:
+          - /url: /analytics
+      - generic [ref=f1e351]:
+        - generic [ref=f1e352]: Fits your stack
+        - generic [ref=f1e353]: SoftSwiss & TrueLabel — native
+        - generic [ref=f1e354]: Any platform with a bonus API + event stream
+        - generic [ref=f1e355]: Zero PII — tokenized events only
+        - generic [ref=f1e356]: Live in up to 2 weeks
+    - generic [ref=f1e357]:
+      - generic [ref=f1e358]: © 2026 PLUG2WIN
+      - generic [ref=f1e359]: Built for regulated markets — MGA / UKGC-grade data protection

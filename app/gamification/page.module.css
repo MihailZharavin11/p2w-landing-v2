@@ -1,0 +1,98 @@
+.accent {
+  color: var(--brand);
+}
+
+.psychTitle {
+  font-size: var(--text-2xl);
+  max-width: 24ch;
+}
+
+.psych {
+  margin-top: 2.4rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+}
+
+.psychCard {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  padding: 1.6rem 1.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.psychCardActive {
+  border-color: var(--brand-line);
+  background: linear-gradient(170deg, oklch(24% 0.04 165), var(--surface));
+}
+
+.psychQuote {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-xl);
+  color: var(--ink);
+}
+
+.psychNote {
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+}
+
+.psychNote strong {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.mechHeading {
+  font-size: var(--text-2xl);
+  margin-bottom: 1rem;
+}
+
+.coinsWrap {
+  background: var(--bg-deep);
+  border-block: 1px solid var(--line-soft);
+}
+
+.coinsTitle {
+  font-size: var(--text-2xl);
+  max-width: 22ch;
+}
+
+.coinsGrid {
+  margin-top: 2.4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.1rem;
+}
+
+.coinCard {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  padding: 1.5rem 1.6rem;
+}
+
+.coinCard h3 {
+  font-size: var(--text-lg);
+}
+
+.coinCard p {
+  margin-top: 0.6rem;
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+}
+
+.coinsFoot {
+  margin-top: 1.6rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .psych {
+    grid-template-columns: 1fr;
+  }
+}

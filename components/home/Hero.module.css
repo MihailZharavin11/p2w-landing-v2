@@ -1,0 +1,295 @@
+.hero {
+  position: relative;
+  padding-block: clamp(4rem, 3rem + 4vw, 7rem) clamp(3rem, 2rem + 3vw, 5rem);
+  overflow: clip;
+}
+
+.glow {
+  position: absolute;
+  inset: -20% -10% auto;
+  height: 120%;
+  background:
+    radial-gradient(42% 55% at 72% 40%, oklch(80% 0.175 162 / 0.13), transparent 70%),
+    radial-gradient(35% 45% at 18% 20%, oklch(56% 0.12 163 / 0.16), transparent 70%);
+  pointer-events: none;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brand);
+  border: 1px solid var(--brand-line);
+  border-radius: 999px;
+  padding: 0.45em 1em;
+  background: var(--brand-soft);
+}
+
+.kickerDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .kickerDot {
+    animation: blink 2.4s infinite;
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.title {
+  margin-top: 1.4rem;
+  font-size: var(--text-hero);
+  letter-spacing: -0.025em;
+  max-width: 17ch;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.accent {
+  color: var(--brand);
+}
+
+.sub {
+  margin-top: 1.4rem;
+  font-size: var(--text-lg);
+  color: var(--ink-mute);
+  max-width: 46ch;
+}
+
+.ctaRow {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.proofStrip {
+  margin-top: 2.8rem;
+  display: flex;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line-soft);
+  padding-top: 1.4rem;
+}
+
+.proofStrip dd {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--gold);
+}
+
+/* — scene — */
+.scene {
+  position: relative;
+  min-height: 34rem;
+}
+
+.phone {
+  position: absolute;
+  inset: 0 auto 0 50%;
+  transform: translateX(-50%);
+  width: min(19rem, 68%);
+  border-radius: 2.2rem;
+  border: 1px solid var(--line);
+  background: var(--bg-deep);
+  padding: 0.55rem;
+  box-shadow:
+    0 40px 80px -30px oklch(0% 0 0 / 0.6),
+    0 0 48px -18px oklch(80% 0.175 162 / 0.22);
+  overflow: hidden;
+}
+
+.phoneFill {
+  height: 100%;
+  width: 100%;
+}
+
+.float {
+  position: absolute;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: oklch(20.5% 0.026 168 / 0.92);
+  backdrop-filter: blur(8px);
+  padding: 0.85rem 1.05rem;
+  box-shadow: 0 22px 45px -20px oklch(0% 0 0 / 0.55);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .float {
+    animation: drift 7s ease-in-out infinite;
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+.offerCard {
+  top: 8%;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  border-color: var(--brand-line);
+}
+
+.offerKicker {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.offerBody {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--ink);
+}
+
+.offerBody em {
+  font-style: normal;
+  color: var(--gold);
+  font-size: 0.9em;
+}
+
+.offerBar {
+  height: 5px;
+  border-radius: 3px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.offerBar span {
+  display: block;
+  height: 100%;
+  width: 70%;
+  border-radius: 3px;
+  background: var(--brand);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .offerBar span {
+    animation: fill 3.2s var(--ease-out) infinite;
+  }
+}
+
+@keyframes fill {
+  0% {
+    width: 12%;
+  }
+
+  60%,
+  100% {
+    width: 70%;
+  }
+}
+
+.metricCard {
+  right: 0;
+  top: 30%;
+  animation-delay: 1.2s;
+}
+
+.metricValue {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: var(--gold);
+}
+
+.raceCard {
+  left: 4%;
+  bottom: 10%;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  animation-delay: 2.1s;
+}
+
+.racePos {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: var(--brand);
+}
+
+.raceLabel {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: var(--ink);
+  font-size: var(--text-sm);
+}
+
+.raceLabel em {
+  font-style: normal;
+  font-weight: 400;
+  font-size: var(--text-xs);
+  color: var(--ink-mute);
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scene {
+    min-height: 30rem;
+    max-width: 26rem;
+    margin-inline: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .scene {
+    min-height: 26rem;
+  }
+
+  .offerCard {
+    left: 0.25rem;
+  }
+
+  .metricCard {
+    right: 0.25rem;
+  }
+}

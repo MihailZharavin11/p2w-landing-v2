@@ -1,0 +1,240 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f3e3]:
+    - generic [ref=f3e5]:
+      - link "PLUG2WIN home" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - generic "PLUG2WIN" [ref=f3e7]:
+          - text: PLUG
+          - img [ref=f3e8]:
+            - generic [ref=f3e10]: "2"
+          - text: WIN
+      - navigation "Modules" [ref=f3e11]:
+        - link "Gamification" [ref=f3e12] [cursor=pointer]:
+          - /url: /gamification
+        - link "Smart Offers" [ref=f3e13] [cursor=pointer]:
+          - /url: /smart-offers
+        - link "Tournaments" [ref=f3e14] [cursor=pointer]:
+          - /url: /tournaments
+        - link "Sport" [ref=f3e15] [cursor=pointer]:
+          - /url: /sport
+        - link "Analytics" [ref=f3e16] [cursor=pointer]:
+          - /url: /analytics
+      - link "Book a demo" [ref=f3e18] [cursor=pointer]:
+        - /url: https://calendly.com/plug-2-win/demo
+  - main [ref=f3e19]:
+    - region [ref=f3e20]:
+      - generic [ref=f3e21]:
+        - generic [ref=f3e22]:
+          - paragraph [ref=f3e23]: PLUG2WIN · Casino Gamification
+          - heading "Gamification. Always on." [level=1] [ref=f3e24]
+          - paragraph [ref=f3e25]: An evergreen meta-game running on top of your casino 24/7 — available to the player at any moment, between and beyond bets. No campaign required.
+          - generic [ref=f3e26]:
+            - link "Book a demo" [ref=f3e27] [cursor=pointer]:
+              - /url: https://calendly.com/plug-2-win/demo
+            - link "All five engines" [ref=f3e28] [cursor=pointer]:
+              - /url: /#engines
+        - img "Missions screen of the gamification widget, branded for a casino" [ref=f3e31]
+    - region [ref=f3e32]:
+      - generic [ref=f3e33]:
+        - heading "Bonuses are passive. Gamification is active." [level=2] [ref=f3e35]
+        - generic [ref=f3e36]:
+          - generic [ref=f3e37]:
+            - generic [ref=f3e38]: Bonus
+            - paragraph [ref=f3e39]: A transaction.
+            - paragraph [ref=f3e40]: One and done. The player receives → uses → forgets.
+          - generic [ref=f3e41]:
+            - generic [ref=f3e42]: Gamification
+            - paragraph [ref=f3e43]: A relationship.
+            - paragraph [ref=f3e44]:
+              - text: Ongoing engagement. The player
+              - strong [ref=f3e45]: earns → progresses → achieves
+              - text: .
+    - region [ref=f3e46]:
+      - generic [ref=f3e47]:
+        - heading "Seven mechanics, one habit loop." [level=2] [ref=f3e49]
+        - generic [ref=f3e50]:
+          - generic [ref=f3e51]:
+            - paragraph [ref=f3e52]: Mechanic 01
+            - 'heading "Daily Missions: a reason to return every day." [level=3] [ref=f3e53]'
+            - paragraph [ref=f3e54]: Players come back to complete new tasks, stay longer chasing mission goals, and feel progress over time.
+            - generic [ref=f3e55]:
+              - generic [ref=f3e56]:
+                - emphasis [ref=f3e57]: Without it
+                - text: Player has no reason to return tomorrow.
+              - generic [ref=f3e58]:
+                - emphasis [ref=f3e59]: With it
+                - text: Players return daily to complete tasks and earn rewards.
+          - img "Daily missions list with progress bars and coin rewards" [ref=f3e62]
+        - generic [ref=f3e63]:
+          - generic [ref=f3e64]:
+            - paragraph [ref=f3e65]:
+              - text: Mechanic 02
+              - generic [ref=f3e66]: Only on PLUG2WIN
+            - 'heading "Piggy Bank: create sunk cost — players won''t leave." [level=3] [ref=f3e67]'
+            - paragraph [ref=f3e68]: The player invests time filling it; leaving means losing it. Breaking the piggy triggers deposits, and watching the balance grow is addictive.
+            - generic [ref=f3e69]:
+              - generic [ref=f3e70]:
+                - emphasis [ref=f3e71]: Without it
+                - text: Nothing holds the player to your brand.
+              - generic [ref=f3e72]:
+                - emphasis [ref=f3e73]: With it
+                - text: The player has something to lose if they leave.
+          - img "Piggy bank screen with a golden astronaut pig and a break button" [ref=f3e76]
+        - generic [ref=f3e77]:
+          - generic [ref=f3e78]:
+            - paragraph [ref=f3e79]: Mechanic 03
+            - 'heading "Scratch Cards: instant dopamine between bets." [level=3] [ref=f3e80]'
+            - paragraph [ref=f3e81]: Quick entertainment that keeps players on site, delivers wins during losing streaks, and brings them back for the free daily card.
+            - generic [ref=f3e82]:
+              - generic [ref=f3e83]:
+                - emphasis [ref=f3e84]: Without it
+                - text: Player sits idle, gets bored, leaves.
+              - generic [ref=f3e85]:
+                - emphasis [ref=f3e86]: With it
+                - text: Quick entertainment keeps the player on site.
+          - img "Scratch card screen with a one million coin prize pool" [ref=f3e89]
+        - generic [ref=f3e90]:
+          - generic [ref=f3e91]:
+            - paragraph [ref=f3e92]: Mechanic 04
+            - 'heading "Deposit to scratch: a deposit feels like winning." [level=3] [ref=f3e93]'
+            - paragraph [ref=f3e94]: Players deposit to get a scratch card with a guaranteed reward. Bigger deposits mean better prizes — and they come back to scratch again.
+            - generic [ref=f3e95]:
+              - generic [ref=f3e96]:
+                - emphasis [ref=f3e97]: Without it
+                - text: A deposit feels like spending money.
+              - generic [ref=f3e98]:
+                - emphasis [ref=f3e99]: With it
+                - text: A deposit feels like winning a prize.
+          - img "Deposit-to-scratch screen offering a card for a 20 EUR deposit" [ref=f3e102]
+        - generic [ref=f3e103]:
+          - generic [ref=f3e104]:
+            - paragraph [ref=f3e105]: Mechanic 05
+            - 'heading "Wheel of Fortune: anticipation, excitement, memory." [level=3] [ref=f3e106]'
+            - paragraph [ref=f3e107]: Spin for coins or after a deposit — a bigger deposit unlocks a better wheel. Every reward becomes an event players remember.
+            - generic [ref=f3e108]:
+              - generic [ref=f3e109]:
+                - emphasis [ref=f3e110]: Without it
+                - text: Bonuses appear silently, no emotion.
+              - generic [ref=f3e111]:
+                - emphasis [ref=f3e112]: With it
+                - text: Every reward is an event.
+          - img "Ornate wheel of fortune with prize sectors and a spin button" [ref=f3e115]
+        - generic [ref=f3e116]:
+          - generic [ref=f3e117]:
+            - paragraph [ref=f3e118]: Mechanic 06
+            - 'heading "Bonus Store: let players choose their rewards." [level=3] [ref=f3e119]'
+            - paragraph [ref=f3e120]: Free spins, bonus cash, lootboxes — choosing feels like winning. Tiered pricing drives more activity toward the rewards players actually want.
+            - generic [ref=f3e121]:
+              - generic [ref=f3e122]:
+                - emphasis [ref=f3e123]: Without it
+                - text: Same bonus for everyone, low motivation.
+              - generic [ref=f3e124]:
+                - emphasis [ref=f3e125]: With it
+                - text: Players work toward rewards they actually want.
+          - img "Bonus store with free-spin offers priced in coins" [ref=f3e128]
+        - generic [ref=f3e129]:
+          - generic [ref=f3e130]:
+            - paragraph [ref=f3e131]: Mechanic 07
+            - 'heading "Lootboxes: mystery rewards players open again and again." [level=3] [ref=f3e132]'
+            - paragraph [ref=f3e133]: Bronze, Silver, Gold and Mystery boxes — the opening animation turns every reward into an event. Won in missions, spun on the wheel, or bought in the store.
+            - generic [ref=f3e134]:
+              - generic [ref=f3e135]:
+                - emphasis [ref=f3e136]: Without it
+                - text: Another flat bonus, forgotten in a second.
+              - generic [ref=f3e137]:
+                - emphasis [ref=f3e138]: With it
+                - text: An unboxing moment that drives deposits and coin spend.
+          - img "Store screen with bronze and silver lootboxes" [ref=f3e141]
+    - region [ref=f3e142]:
+      - generic [ref=f3e143]:
+        - 'heading "Coins: a closed economy you fully control." [level=2] [ref=f3e145]'
+        - generic [ref=f3e146]:
+          - generic [ref=f3e147]:
+            - heading "You control value" [level=3] [ref=f3e148]
+            - paragraph [ref=f3e149]: You decide coin value and adjust the economy anytime.
+          - generic [ref=f3e150]:
+            - heading "Drive desired actions" [level=3] [ref=f3e151]
+            - paragraph [ref=f3e152]: Players earn coins for actions you want — and spend them only in your store.
+          - generic [ref=f3e153]:
+            - heading "Perceived value" [level=3] [ref=f3e154]
+            - paragraph [ref=f3e155]: 1000 coins feels bigger than 1 euro — spending behavior without financial risk.
+        - paragraph [ref=f3e157]: Reward players without real money cost.
+    - region "Results" [ref=f3e158]:
+      - generic [ref=f3e159]:
+        - heading "The habit loop shows up in the money." [level=2] [ref=f3e161]
+        - generic [ref=f3e163]:
+          - generic [ref=f3e164]:
+            - definition [ref=f3e165]: +15–66%
+            - term [ref=f3e166]: ARPPU · live A/B
+          - generic [ref=f3e167]:
+            - definition [ref=f3e168]: +13–66%
+            - term [ref=f3e169]: Deposits per user
+          - generic [ref=f3e170]:
+            - definition [ref=f3e171]: +6–46%
+            - term [ref=f3e172]: Avg deposit
+          - generic [ref=f3e173]:
+            - definition [ref=f3e174]: ≤ 2 weeks
+            - term [ref=f3e175]: Integration, API only
+        - paragraph [ref=f3e177]: "Live A/B splits on real brands — control vs test, same games, same bonuses. Full tables shared in the demo, brands under NDA. Roadmap: real prizes in store — iPhones, branded merch, gift cards."
+    - region [ref=f3e178]:
+      - generic [ref=f3e179]:
+        - generic [ref=f3e180]:
+          - heading "See the meta-game running on your brand." [level=2] [ref=f3e181]
+          - paragraph [ref=f3e182]: Thirty minutes, your colors, your games — we'll show the bubble, the missions and the store exactly as your players would see them.
+          - link "Book a 30-min demo" [ref=f3e183] [cursor=pointer]:
+            - /url: https://calendly.com/plug-2-win/demo
+        - navigation "Other modules" [ref=f3e187]:
+          - text: More from the platform
+          - generic [ref=f3e188]:
+            - link "Smart Offers Every player gets their own offer." [ref=f3e189] [cursor=pointer]:
+              - /url: /smart-offers
+              - strong [ref=f3e190]: Smart Offers
+              - generic [ref=f3e191]: Every player gets their own offer.
+            - link "Tournaments Players compete. You keep them longer." [ref=f3e192] [cursor=pointer]:
+              - /url: /tournaments
+              - strong [ref=f3e193]: Tournaments
+              - generic [ref=f3e194]: Players compete. You keep them longer.
+            - link "Sport Own the cross-vertical player." [ref=f3e195] [cursor=pointer]:
+              - /url: /sport
+              - strong [ref=f3e196]: Sport
+              - generic [ref=f3e197]: Own the cross-vertical player.
+            - link "Analytics Know every player. Decide with data." [ref=f3e198] [cursor=pointer]:
+              - /url: /analytics
+              - strong [ref=f3e199]: Analytics
+              - generic [ref=f3e200]: Know every player. Decide with data.
+  - contentinfo [ref=f3e201]:
+    - generic [ref=f3e202]:
+      - generic [ref=f3e203]:
+        - link "PLUG2WIN home" [ref=f3e204] [cursor=pointer]:
+          - /url: /
+          - generic "PLUG2WIN" [ref=f3e205]:
+            - text: PLUG
+            - img [ref=f3e206]:
+              - generic [ref=f3e208]: "2"
+            - text: WIN
+        - paragraph [ref=f3e209]: Managed engagement platform for iGaming operators. Five engines, one coin economy — run by the team that built them.
+        - link "Book a demo" [ref=f3e210] [cursor=pointer]:
+          - /url: https://calendly.com/plug-2-win/demo
+      - navigation "Modules (footer)" [ref=f3e211]:
+        - generic [ref=f3e212]: Platform
+        - link "Casino Gamification" [ref=f3e213] [cursor=pointer]:
+          - /url: /gamification
+        - link "Smart Offers" [ref=f3e214] [cursor=pointer]:
+          - /url: /smart-offers
+        - link "Tournaments" [ref=f3e215] [cursor=pointer]:
+          - /url: /tournaments
+        - link "Sport Module" [ref=f3e216] [cursor=pointer]:
+          - /url: /sport
+        - link "Analytics" [ref=f3e217] [cursor=pointer]:
+          - /url: /analytics
+      - generic [ref=f3e218]:
+        - generic [ref=f3e219]: Fits your stack
+        - generic [ref=f3e220]: SoftSwiss & TrueLabel — native
+        - generic [ref=f3e221]: Any platform with a bonus API + event stream
+        - generic [ref=f3e222]: Zero PII — tokenized events only
+        - generic [ref=f3e223]: Live in up to 2 weeks
+    - generic [ref=f3e224]:
+      - generic [ref=f3e225]: © 2026 PLUG2WIN
+      - generic [ref=f3e226]: Built for regulated markets — MGA / UKGC-grade data protection

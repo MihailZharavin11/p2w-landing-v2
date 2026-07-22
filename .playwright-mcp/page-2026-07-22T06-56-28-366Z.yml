@@ -1,0 +1,214 @@
+- generic [active] [ref=f4e1]:
+  - link "Skip to content" [ref=f4e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f4e3]:
+    - generic [ref=f4e5]:
+      - link "PLUG2WIN home" [ref=f4e6] [cursor=pointer]:
+        - /url: /
+        - generic "PLUG2WIN" [ref=f4e7]:
+          - text: PLUG
+          - img [ref=f4e8]:
+            - generic [ref=f4e10]: "2"
+          - text: WIN
+      - navigation "Modules" [ref=f4e11]:
+        - link "Gamification" [ref=f4e12] [cursor=pointer]:
+          - /url: /gamification
+        - link "Smart Offers" [ref=f4e13] [cursor=pointer]:
+          - /url: /smart-offers
+        - link "Tournaments" [ref=f4e14] [cursor=pointer]:
+          - /url: /tournaments
+        - link "Sport" [ref=f4e15] [cursor=pointer]:
+          - /url: /sport
+        - link "Analytics" [ref=f4e16] [cursor=pointer]:
+          - /url: /analytics
+      - link "Book a demo (opens Calendly in a new tab)" [ref=f4e18] [cursor=pointer]:
+        - /url: https://calendly.com/plug-2-win/demo
+        - text: Book a demo
+        - generic [ref=f4e19]: (opens Calendly in a new tab)
+  - main [ref=f4e20]:
+    - region [ref=f4e21]:
+      - generic [ref=f4e22]:
+        - generic [ref=f4e23]:
+          - paragraph [ref=f4e24]: PLUG2WIN · Analytics Module
+          - heading "Know every player. Decide with data." [level=1] [ref=f4e25]
+          - paragraph [ref=f4e26]: Player intelligence inside the P2W admin — segments, churn risk and LTV forecasts on every player, refreshed daily. Retention instead of losses; precise targeting instead of carpet-bombing bonuses.
+          - generic [ref=f4e27]:
+            - link "Book a demo (opens Calendly in a new tab)" [ref=f4e28] [cursor=pointer]:
+              - /url: https://calendly.com/plug-2-win/demo
+              - text: Book a demo
+              - generic [ref=f4e29]: (opens Calendly in a new tab)
+            - link "All five engines" [ref=f4e30] [cursor=pointer]:
+              - /url: /#engines
+        - 'img "Churn dashboard: 2,276 players scored daily, 1,380 at high risk, €344,000 of revenue at risk; risk split donut and per-segment risk bars" [ref=f4e32]':
+          - generic [ref=f4e33]:
+            - generic [ref=f4e34]: Churn — at-risk players
+            - generic [ref=f4e35]: refreshed daily
+          - generic [ref=f4e36]:
+            - generic [ref=f4e37]:
+              - definition [ref=f4e38]: 2,276
+              - term [ref=f4e39]: players scored
+            - generic [ref=f4e40]:
+              - definition [ref=f4e41]: 1,380
+              - term [ref=f4e42]: high risk
+            - generic [ref=f4e43]:
+              - definition [ref=f4e44]: €344k
+              - term [ref=f4e45]: revenue at risk
+          - generic [ref=f4e46]:
+            - generic [ref=f4e47]:
+              - generic [ref=f4e49]:
+                - strong [ref=f4e50]: 61%
+                - emphasis [ref=f4e51]: high
+              - generic [ref=f4e52]: high · medium · low
+            - generic [ref=f4e56]: VIP at risk
+            - generic [ref=f4e58]: 145 players
+            - generic [ref=f4e59]: Fading regulars
+            - generic [ref=f4e61]: 431 players
+            - generic [ref=f4e62]: New, low risk
+            - generic [ref=f4e64]: 652 players
+          - generic [ref=f4e65]: Sort by Revenue at Risk — save the top first.
+    - region [ref=f4e66]:
+      - generic [ref=f4e67]:
+        - heading "Tens of thousands of players. Decisions made blind." [level=2] [ref=f4e69]
+        - list [ref=f4e70]:
+          - listitem [ref=f4e71]:
+            - generic [ref=f4e72]: Working blind, on gut feeling
+            - generic [ref=f4e73]: →
+            - generic [ref=f4e74]: Segments, churn risk and LTV forecast on every player
+          - listitem [ref=f4e75]:
+            - generic [ref=f4e76]: Churn noticed after the player is gone
+            - generic [ref=f4e77]: →
+            - generic [ref=f4e78]: At-risk players flagged in advance — still saveable
+          - listitem [ref=f4e79]:
+            - generic [ref=f4e80]: Blanket bonuses to everyone
+            - generic [ref=f4e81]: →
+            - generic [ref=f4e82]: Budget by Revenue at Risk — LTV × churn
+          - listitem [ref=f4e83]:
+            - generic [ref=f4e84]: VIPs hunted in manual exports
+            - generic [ref=f4e85]: →
+            - generic [ref=f4e86]: Whale tracker, always up to date
+          - listitem [ref=f4e87]:
+            - generic [ref=f4e88]: Yesterday's report from BI
+            - generic [ref=f4e89]: →
+            - generic [ref=f4e90]: A fresh daily snapshot in your admin
+    - region [ref=f4e91]:
+      - generic [ref=f4e92]:
+        - heading "A decision-making hub for your player base." [level=2] [ref=f4e94]
+        - img "Player behavior — bets, deposits, sessions — feeds ML models for churn, LTV and clustering, recalculated daily, and lands as dashboards, lists and profiles in the admin." [ref=f4e96]:
+          - generic [ref=f4e97]:
+            - generic [ref=f4e98]: Player behavior
+            - generic [ref=f4e99]: bets · deposits · sessions
+          - generic [ref=f4e101]:
+            - generic [ref=f4e102]: ML models
+            - generic [ref=f4e103]: churn · LTV · clustering — recalculated daily
+          - generic [ref=f4e105]:
+            - generic [ref=f4e106]: Analytics module
+            - generic [ref=f4e107]: dashboards, lists, profiles in your admin
+        - generic [ref=f4e109]:
+          - paragraph [ref=f4e110]: "Any audience that matters — in clicks, not exports:"
+          - list [ref=f4e111]:
+            - listitem [ref=f4e112]: Lifecycle
+            - listitem [ref=f4e113]: Value tier
+            - listitem [ref=f4e114]: Activity level
+            - listitem [ref=f4e115]: Gamification engagement
+            - listitem [ref=f4e116]: Deposit behavior
+            - listitem [ref=f4e117]: GGR profile
+            - listitem [ref=f4e118]: Game preference
+            - listitem [ref=f4e119]: Session pattern
+    - region [ref=f4e120]:
+      - generic [ref=f4e121]:
+        - 'heading "Inside the module: real dashboards, daily fresh." [level=2] [ref=f4e123]'
+        - generic [ref=f4e124]:
+          - generic [ref=f4e125]:
+            - 'img "Overview dashboard: total players, average LTV, weekly GGR, model status and trends" [ref=f4e126]'
+            - generic [ref=f4e127]: Overview — the brand's pulse in 10 seconds
+          - generic [ref=f4e128]:
+            - 'img "Churn dashboard: risk distribution donut, daily churn trend and risk by segment" [ref=f4e129]'
+            - generic [ref=f4e130]: Churn — who to save right now
+          - generic [ref=f4e131]:
+            - img "LTV forecast dashboard with predicted book value and revenue at risk" [ref=f4e132]
+            - generic [ref=f4e133]: LTV — budget by future value
+          - generic [ref=f4e134]:
+            - img "Segment transitions dashboard showing player movements between groups" [ref=f4e135]
+            - generic [ref=f4e136]: Transitions — see the trend before it hits revenue
+        - paragraph [ref=f4e138]: Plus Segment Explorer, the player-list workhorse, a full single-player dossier, whale tracker, cohorts and Model Health with audited backtesting. Read-only, strict brand isolation — safe for any employee.
+    - region "Results" [ref=f4e139]:
+      - generic [ref=f4e140]:
+        - heading "Honest numbers. No inflated expectations." [level=2] [ref=f4e142]
+        - generic [ref=f4e144]:
+          - generic [ref=f4e145]:
+            - definition [ref=f4e146]: "0.91"
+            - term [ref=f4e147]: Churn model AUC
+          - generic [ref=f4e148]:
+            - definition [ref=f4e149]: Daily
+            - term [ref=f4e150]: Full snapshot recalculation
+          - generic [ref=f4e151]:
+            - definition [ref=f4e152]: "8"
+            - term [ref=f4e153]: Segmentation dimensions
+          - generic [ref=f4e154]:
+            - definition [ref=f4e155]: Read-only
+            - term [ref=f4e156]: Never touches game logic
+        - paragraph [ref=f4e158]: Predictions are probabilities that rank who to save first — false positives happen, and we say so. LTV is a forward view that sharpens as history accumulates. Dashboards above show demo data.
+    - region [ref=f4e159]:
+      - generic [ref=f4e160]:
+        - generic [ref=f4e161]:
+          - heading "See your own players in it." [level=2] [ref=f4e162]
+          - paragraph [ref=f4e163]: The module is live in the P2W admin today. Book a demo — we'll walk through real dashboards and show what your retention team sees on day one.
+          - link "Book a 30-min demo (opens Calendly in a new tab)" [ref=f4e164] [cursor=pointer]:
+            - /url: https://calendly.com/plug-2-win/demo
+            - text: Book a 30-min demo
+            - generic [ref=f4e167]: (opens Calendly in a new tab)
+        - navigation "Other modules" [ref=f4e169]:
+          - text: More from the platform
+          - generic [ref=f4e170]:
+            - link "Gamification Always on." [ref=f4e171] [cursor=pointer]:
+              - /url: /gamification
+              - strong [ref=f4e172]: Gamification
+              - generic [ref=f4e173]: Always on.
+            - link "Smart Offers Every player gets their own offer." [ref=f4e174] [cursor=pointer]:
+              - /url: /smart-offers
+              - strong [ref=f4e175]: Smart Offers
+              - generic [ref=f4e176]: Every player gets their own offer.
+            - link "Tournaments Players compete. You keep them longer." [ref=f4e177] [cursor=pointer]:
+              - /url: /tournaments
+              - strong [ref=f4e178]: Tournaments
+              - generic [ref=f4e179]: Players compete. You keep them longer.
+            - link "Sport Own the cross-vertical player." [ref=f4e180] [cursor=pointer]:
+              - /url: /sport
+              - strong [ref=f4e181]: Sport
+              - generic [ref=f4e182]: Own the cross-vertical player.
+  - contentinfo [ref=f4e183]:
+    - generic [ref=f4e184]:
+      - generic [ref=f4e185]:
+        - link "PLUG2WIN home" [ref=f4e186] [cursor=pointer]:
+          - /url: /
+          - generic "PLUG2WIN" [ref=f4e187]:
+            - text: PLUG
+            - img [ref=f4e188]:
+              - generic [ref=f4e190]: "2"
+            - text: WIN
+        - paragraph [ref=f4e191]: Managed engagement platform for iGaming operators. Five engines, one coin economy — run by the team that built them.
+        - link "Book a demo (opens Calendly in a new tab)" [ref=f4e192] [cursor=pointer]:
+          - /url: https://calendly.com/plug-2-win/demo
+          - text: Book a demo
+          - generic [ref=f4e193]: (opens Calendly in a new tab)
+      - navigation "Modules (footer)" [ref=f4e194]:
+        - generic [ref=f4e195]: Platform
+        - link "Casino Gamification" [ref=f4e196] [cursor=pointer]:
+          - /url: /gamification
+        - link "Smart Offers" [ref=f4e197] [cursor=pointer]:
+          - /url: /smart-offers
+        - link "Tournaments" [ref=f4e198] [cursor=pointer]:
+          - /url: /tournaments
+        - link "Sport Module" [ref=f4e199] [cursor=pointer]:
+          - /url: /sport
+        - link "Analytics" [ref=f4e200] [cursor=pointer]:
+          - /url: /analytics
+      - generic [ref=f4e201]:
+        - generic [ref=f4e202]: Fits your stack
+        - generic [ref=f4e203]: SoftSwiss & TrueLabel — native
+        - generic [ref=f4e204]: Any platform with a bonus API + event stream
+        - generic [ref=f4e205]: Zero PII — tokenized events only
+        - generic [ref=f4e206]: Live in up to 2 weeks
+    - generic [ref=f4e207]:
+      - generic [ref=f4e208]: © 2026 PLUG2WIN
+      - generic [ref=f4e209]: Built for regulated markets — MGA / UKGC-grade data protection

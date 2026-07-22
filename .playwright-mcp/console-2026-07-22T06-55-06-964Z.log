@@ -1,0 +1,56 @@
+[     420ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom-client.development.js:25630
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 80px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %call-caps-body%c text-transform: uppercase on 32 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 70px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   11293ms] [LOG] %call-caps-body%c text-transform: uppercase on 37 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 80px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %call-caps-body%c text-transform: uppercase on 32 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 70px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   14177ms] [LOG] %call-caps-body%c text-transform: uppercase on 37 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24438ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 80px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24438ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24438ms] [LOG] %call-caps-body%c text-transform: uppercase on 32 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 70px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   24439ms] [LOG] %call-caps-body%c text-transform: uppercase on 37 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35495ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 80px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35495ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35495ms] [LOG] %call-caps-body%c text-transform: uppercase on 32 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35495ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35495ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35496ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35496ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35496ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35496ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35496ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 70px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   35496ms] [LOG] %call-caps-body%c text-transform: uppercase on 37 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 80px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %call-caps-body%c text-transform: uppercase on 32 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 45px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 60px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %cgpt-thin-border-wide-shadow%c 1px border + 70px shadow blur color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551
+[   43964ms] [LOG] %call-caps-body%c text-transform: uppercase on 37 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node @ http://localhost:8400/detect.js:4551

@@ -1,0 +1,124 @@
+.h2 {
+  font-size: var(--text-2xl);
+  max-width: 26ch;
+}
+
+.accent {
+  color: var(--brand);
+}
+
+.coral {
+  color: var(--coral);
+}
+
+.pains {
+  list-style: none;
+  margin: 2.4rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+.pain {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 1.2rem 1.3rem;
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+}
+
+.pain strong {
+  display: block;
+  color: var(--coral);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.mechWrap {
+  margin-top: 1rem;
+}
+
+.safeWrap {
+  background: var(--bg-deep);
+  border-block: 1px solid var(--line-soft);
+}
+
+.safeGrid {
+  margin-top: 2.4rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 1rem;
+}
+
+.safeCard {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 1.3rem 1.4rem;
+}
+
+.safeCard h3 {
+  font-size: var(--text-base);
+}
+
+.safeCard p {
+  margin-top: 0.5rem;
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+}
+
+.safeFoot {
+  margin-top: 1.6rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.journey {
+  list-style: none;
+  margin: 2.6rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  max-width: 46rem;
+}
+
+.journeyStep {
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+  padding: 1.05rem 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.journeyStep:first-child {
+  border-top: 1px solid var(--line-soft);
+}
+
+.journeyNum {
+  flex-shrink: 0;
+  width: 1.9rem;
+  height: 1.9rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid var(--brand-line);
+  color: var(--brand);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  background: var(--brand-soft);
+}
+
+.journeyAct {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.journeyResult {
+  display: block;
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+  margin-top: 0.15rem;
+}

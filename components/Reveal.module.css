@@ -1,0 +1,20 @@
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    transition: opacity 0.7s var(--ease-out) var(--reveal-delay, 0ms),
+      transform 0.7s var(--ease-out) var(--reveal-delay, 0ms);
+  }
+
+  /* hidden state exists only after JS opts in (data-reveal set alongside the observer) */
+  .reveal[data-reveal="pending"]:not([data-shown="true"]) {
+    opacity: 0.001;
+  }
+
+  .reveal[data-from="up"][data-reveal="pending"]:not([data-shown="true"]) {
+    transform: translateY(22px);
+  }
+}

@@ -1,0 +1,131 @@
+.title {
+  font-size: var(--text-2xl);
+}
+
+.accent {
+  color: var(--brand);
+}
+
+.lede {
+  margin-top: 1rem;
+  color: var(--ink-mute);
+  font-size: var(--text-lg);
+  max-width: 56ch;
+}
+
+.band {
+  margin: 3rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-block: 1px solid var(--line);
+}
+
+.bandItem {
+  padding: 1.8rem 1.5rem;
+  border-right: 1px solid var(--line-soft);
+}
+
+.bandItem:last-child {
+  border-right: 0;
+}
+
+.bandItem dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3.4rem);
+  color: var(--gold);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.bandItem dt {
+  margin-top: 0.3rem;
+}
+
+.cases {
+  margin-top: 2.6rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+}
+
+.case {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  padding: 1.5rem 1.6rem;
+}
+
+.caseHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.caseHead h3 {
+  font-size: var(--text-lg);
+}
+
+.caseScale {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+
+.ledger {
+  margin: 1.1rem 0 0;
+}
+
+.ledgerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-block: 0.55rem;
+  border-top: 1px solid var(--line-soft);
+}
+
+.ledgerRow dt {
+  color: var(--ink-mute);
+  font-size: var(--text-sm);
+}
+
+.ledgerRow dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.footnote {
+  margin-top: 1.8rem;
+  font-size: var(--text-sm);
+  color: var(--ink-mute);
+  max-width: 72ch;
+}
+
+@media (max-width: 860px) {
+  .band {
+    grid-template-columns: 1fr;
+  }
+
+  .bandItem {
+    border-right: 0;
+    border-bottom: 1px solid var(--line-soft);
+    padding: 1.2rem 0.4rem;
+  }
+
+  .bandItem:last-child {
+    border-bottom: 0;
+  }
+
+  .cases {
+    grid-template-columns: 1fr;
+  }
+}

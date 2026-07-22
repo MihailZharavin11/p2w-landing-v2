@@ -1,0 +1,250 @@
+.card {
+  width: 100%;
+  max-width: 26rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(175deg, var(--surface), var(--bg-deep));
+  box-shadow: 0 30px 60px -30px oklch(0% 0 0 / 0.6);
+  padding: 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand);
+  border: 1px solid var(--brand-line);
+  border-radius: 999px;
+  padding: 0.25em 0.75em;
+  background: var(--brand-soft);
+  white-space: nowrap;
+}
+
+.kpis {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  border-block: 1px solid var(--line-soft);
+  padding-block: 0.8rem;
+}
+
+.kpis dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.kpis dt {
+  font-size: 0.72rem;
+  color: var(--ink-mute);
+  margin-top: 0.1rem;
+}
+
+.coral {
+  color: var(--coral) !important;
+}
+
+.gold {
+  color: var(--gold) !important;
+}
+
+.body {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.donutWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.donut {
+  width: 6.2rem;
+  height: 6.2rem;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--coral) 0 61%,
+    var(--gold) 61% 72%,
+    var(--brand) 72% 100%
+  );
+  display: grid;
+  place-items: center;
+}
+
+.donutHole {
+  width: 4.1rem;
+  height: 4.1rem;
+  border-radius: 50%;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.05;
+}
+
+.donutHole strong {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.donutHole em {
+  font-style: normal;
+  font-size: 0.62rem;
+  color: var(--ink-mute);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.legend {
+  font-size: 0.62rem;
+  color: var(--ink-mute);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  white-space: nowrap;
+}
+
+.legend i {
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend i[data-tone="coral"] {
+  background: var(--coral);
+}
+
+.legend i[data-tone="gold"] {
+  background: var(--gold);
+}
+
+.legend i[data-tone="brand"] {
+  background: var(--brand);
+}
+
+.segments {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.segments li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "name value" "bar bar";
+  gap: 0.25rem 0.6rem;
+  align-items: baseline;
+}
+
+.segName {
+  grid-area: name;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.segValue {
+  grid-area: value;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-mute);
+  font-variant-numeric: tabular-nums;
+}
+
+.segBar {
+  grid-area: bar;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.segBar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .segBar span {
+    animation: growBar 1s var(--ease-out) both;
+    animation-delay: 0.3s;
+    transform-origin: left;
+  }
+}
+
+@keyframes growBar {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.segBar span[data-tone="coral"] {
+  background: var(--coral);
+}
+
+.segBar span[data-tone="gold"] {
+  background: var(--gold);
+}
+
+.segBar span[data-tone="brand"] {
+  background: var(--brand);
+}
+
+.foot {
+  font-size: 0.75rem;
+  color: var(--ink-mute);
+  border-top: 1px solid var(--line-soft);
+  padding-top: 0.8rem;
+}
+
+@media (max-width: 480px) {
+  .body {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .donutWrap {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
